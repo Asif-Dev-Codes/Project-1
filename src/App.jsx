@@ -175,69 +175,172 @@ function App() {
     </div>
   );
 }
-
 const styles = {
 
   page: {
     minHeight: "100vh",
 
+    background:
+      "linear-gradient(135deg, #0f172a, #1e293b, #334155)",
+
     display: "flex",
+
     justifyContent: "center",
+
     alignItems: "center",
 
     padding: "20px",
+
+    boxSizing: "border-box",
   },
 
   container: {
     width: "100%",
-    maxWidth: "500px",
 
-    backgroundColor: "white",
+    maxWidth: "550px",
 
-    padding: "30px",
+    background:
+      "rgba(255,255,255,0.08)",
 
-    borderRadius: "15px",
+    backdropFilter: "blur(12px)",
+
+    border: "1px solid rgba(255,255,255,0.1)",
+
+    padding: "25px",
+
+    borderRadius: "20px",
 
     boxShadow:
-      "0 10px 30px rgba(0,0,0,0.3)",
+      "0 8px 30px rgba(0,0,0,0.3)",
 
     fontFamily: "Arial",
+
+    color: "white",
   },
 
   heading: {
     textAlign: "center",
+
     marginBottom: "25px",
-    color: "#222",
+
+    fontSize: "2rem",
+
+    fontWeight: "bold",
+
+    letterSpacing: "1px",
   },
 
   inputContainer: {
     display: "flex",
+
     gap: "10px",
+
     marginBottom: "20px",
+
+    flexWrap: "wrap",
   },
 
   input: {
     flex: 1,
 
-    padding: "12px",
+    minWidth: "200px",
 
-    borderRadius: "8px",
+    padding: "14px",
 
-    border: "1px solid #ccc",
+    borderRadius: "10px",
+
+    border: "none",
+
+    outline: "none",
 
     fontSize: "16px",
 
-    outline: "none",
+    backgroundColor: "rgba(255,255,255,0.15)",
+
+    color: "white",
   },
 
   addButton: {
-    padding: "12px 18px",
+    padding: "14px 20px",
 
-    backgroundColor: "#222",
+    background:
+      "linear-gradient(to right, #22c55e, #16a34a)",
 
     color: "white",
 
     border: "none",
+
+    borderRadius: "10px",
+
+    cursor: "pointer",
+
+    fontWeight: "bold",
+
+    transition: "0.3s",
+  },
+
+  list: {
+    listStyle: "none",
+
+    padding: 0,
+
+    margin: 0,
+  },
+
+  emptyText: {
+    textAlign: "center",
+
+    color: "#cbd5e1",
+
+    marginTop: "20px",
+  },
+
+  listItem: {
+    background:
+      "rgba(255,255,255,0.1)",
+
+    padding: "15px",
+
+    marginBottom: "12px",
+
+    borderRadius: "12px",
+
+    display: "flex",
+
+    justifyContent: "space-between",
+
+    alignItems: "center",
+
+    gap: "12px",
+
+    flexWrap: "wrap",
+  },
+
+  taskText: {
+    fontSize: "16px",
+
+    flex: 1,
+
+    wordBreak: "break-word",
+  },
+
+  buttonGroup: {
+    display: "flex",
+
+    gap: "8px",
+
+    flexWrap: "wrap",
+  },
+
+  completeButton: {
+    background:
+      "linear-gradient(to right, #22c55e, #15803d)",
+
+    color: "white",
+
+    border: "none",
+
+    padding: "8px 14px",
 
     borderRadius: "8px",
 
@@ -246,87 +349,37 @@ const styles = {
     fontWeight: "bold",
   },
 
-  list: {
-    listStyle: "none",
-    padding: 0,
-    margin: 0,
-  },
-
-  emptyText: {
-    textAlign: "center",
-    color: "gray",
-    marginTop: "20px",
-  },
-
-  listItem: {
-    backgroundColor: "#f5f5f5",
-
-    padding: "12px",
-
-    marginBottom: "12px",
-
-    borderRadius: "10px",
-
-    display: "flex",
-
-    justifyContent: "space-between",
-
-    alignItems: "center",
-
-    gap: "10px",
-  },
-
-  taskText: {
-    fontSize: "16px",
-    wordBreak: "break-word",
-  },
-
-  buttonGroup: {
-    display: "flex",
-    gap: "8px",
-  },
-
-  completeButton: {
-    backgroundColor: "green",
-
-    color: "white",
-
-    border: "none",
-
-    padding: "7px 12px",
-
-    borderRadius: "6px",
-
-    cursor: "pointer",
-  },
-
   undoButton: {
-    backgroundColor: "#ff9800",
+    background:
+      "linear-gradient(to right, #f59e0b, #d97706)",
 
     color: "white",
 
     border: "none",
 
-    padding: "7px 12px",
+    padding: "8px 14px",
 
-    borderRadius: "6px",
+    borderRadius: "8px",
 
     cursor: "pointer",
+
+    fontWeight: "bold",
   },
 
   deleteButton: {
-    backgroundColor: "crimson",
+    background:
+      "linear-gradient(to right, #ef4444, #dc2626)",
 
     color: "white",
 
     border: "none",
 
-    padding: "7px 12px",
+    padding: "8px 14px",
 
-    borderRadius: "6px",
+    borderRadius: "8px",
 
     cursor: "pointer",
+
+    fontWeight: "bold",
   },
 };
-
-export default App;
